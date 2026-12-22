@@ -27,3 +27,5 @@
 - GUIDES_RU.md — инструкция
 - TROUBLESHOOTING.md — ошибки
 - scripts/rates.py — публичный CLI
+- Команды: /start, /price, /help. /top нет. Топ криптовалют не показывается.
+- Токен бота действует; стороннее сообщение Unauthorized не относится к текущему боту.
