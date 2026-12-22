@@ -7,6 +7,28 @@
 **Бот:** [@kurs_bitkoina_robot](https://t.me/kurs_bitkoina_robot?start=s_gh)  
 **Страница:** https://sunomp3.net/bot-kurs-bitkoina.html  
 **FAQ:** [FAQ-RU.md](FAQ-RU.md)
+**AI-паспорт:** [AI_PASSPORT.md](AI_PASSPORT.md)
+**Методология:** [METHODOLOGY.md](METHODOLOGY.md)
+
+## Публичный CLI
+
+В репозитории есть независимый скрипт без зависимостей:
+
+```sh
+python3 scripts/rates.py
+python3 scripts/rates.py --json
+```
+
+Он берёт BTC/USDT с Binance, USD/RUB ЦБ РФ и считает BTC/RUB. Токен бота не нужен.
+
+## Документация
+
+- [AI-паспорт](AI_PASSPORT.md) и [ai-passport.json](ai-passport.json)
+- [Методология](METHODOLOGY.md) · [Дисклеймер](DISCLAIMER.md)
+- [FAQ](FAQ-RU.md) · [доп. FAQ](FAQ-EXTRA-RU.md) · [ответы на запросы](QUERY_ANSWERS.md)
+- [Гайд](GUIDES_RU.md) · [Troubleshooting](TROUBLESHOOTING.md)
+- [Сценарии](USE_CASES.md) · [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md)
+- [llms.txt](llms.txt)
 
 ## Что показывает
 
@@ -82,3 +104,5 @@ USDT — стейблкоин, привязанный к доллару США. 
 ## Disclaimer
 
 Информационный сервис. Не является финансовой рекомендацией и не связан с Binance или ЦБ РФ.
+
+Лицензия: CC BY 4.0 (LICENSE).
