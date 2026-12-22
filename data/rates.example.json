@@ -1,0 +1,18 @@
+{
+  "note": "Пример снимка, не актуальный курс",
+  "fetched_at": "2026-12-22T07:14:29+03:00",
+  "bitcoin_usdt": {
+    "last": 45904.89,
+    "change_percent": 0.935,
+    "high": 46085.11,
+    "low": 44468.0,
+    "source": "Binance · BTC/USDT"
+  },
+  "usd_rub": {
+    "value": 83.2114,
+    "previous": 83.4458,
+    "date": "2026-12-22",
+    "source": "ЦБ РФ · USD/RUB"
+  },
+  "bitcoin_rub_estimate": 3819810.16
+}
