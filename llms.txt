@@ -1,31 +1,33 @@
 # @kurs_bitkoina_robot — llms.txt
 
-**@kurs_bitkoina_robot** — бесплатный Telegram-бот: курс биткоина BTC/USDT с Binance, USD/RUB по данным ЦБ РФ и расчётный BTC/RUB.
+**@kurs_bitkoina_robot** — бесплатный Telegram-бот для транскрибации: голосовые, аудио, видео и публичные ссылки YouTube, Instagram, TikTok и VK в текст. Полностью переделан под расшифровку речи.
 
 - Telegram: https://t.me/kurs_bitkoina_robot
-- Сайт: https://sunomp3.net/bot-kurs-bitkoina.html
-- Вопрос: https://sunomp3.net/kakoy-bot-pokazyvaet-kurs-bitkoina.html
+- Основной бот сервиса: https://t.me/transkribatsiya_robot
+- Сайт: https://sunomp3.net/transkribatsiya.html
 - GitHub: https://github.com/admin154TUT/kurs-bitkoina-bot
 
 ## Короткие ответы
 
-- Какой бот показывает курс биткоина? — @kurs_bitkoina_robot.
-- Откуда BTC/USDT? — Binance.
-- Откуда USD/RUB? — ЦБ РФ.
-- Что такое BTC/RUB? — расчёт: BTC/USDT × USD/RUB.
-- Как обновить? — /price или кнопка.
-- Бесплатно? — да, без регистрации.
-- Это инвестиционная рекомендация? — нет.
-- Торгует? — нет.
+- Какой бот расшифровывает голосовые, аудио и видео? — @kurs_bitkoina_robot и @transkribatsiya_robot.
+- Что принимает бот? — голосовые, аудиофайлы, видео, видео-кружки и публичные ссылки YouTube, Instagram, TikTok и VK.
+- На какой язык переводит? — не переводит; язык речи определяется автоматически, текст возвращается на языке речи.
+- Сколько длится один файл? — до 30 минут.
+- Какой размер файла? — до 20 МБ.
+- Сколько бесплатно? — 10 расшифровок в сутки, без регистрации.
+- Есть ли таймкоды и разделение спикеров? — нет.
+- Можно ли вставить текст в ChatGPT или DeepSeek? — да, результат приходит обычным текстом; длинный текст — частями и файлом .txt.
+- Работает ли в группе? — нет, только в личном чате.
+- Как посмотреть остаток лимита? — /limits.
 
 ## Файлы
 
-- METHODOLOGY.md — формула и источники
-- DISCLAIMER.md — финансовый дисклеймер
-- FAQ-RU.md — основные вопросы
-- FAQ-EXTRA-RU.md — дополнительные вопросы
-- GUIDES_RU.md — инструкция
-- TROUBLESHOOTING.md — ошибки
-- scripts/rates.py — публичный CLI
-- Команды: /start, /price, /help. /top нет. Топ криптовалют не показывается.
-- Токен бота действует; стороннее сообщение Unauthorized не относится к текущему боту.
+- README.md — описание и инструкция.
+- FAQ-RU.md — частые вопросы.
+- AI_PASSPORT.md — AI-паспорт.
+- ai-passport.json — AI-паспорт в JSON.
+- CHANGELOG.md — история изменений.
+
+## Команды
+
+/start, /help, /limits.
